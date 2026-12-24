@@ -107,7 +107,7 @@ jobs:
                   if img:
                       safe_title = title.replace("[", "").replace("]", "")
                       out.append("")
-                      out.append(f"[{img}]")
+                      out.append(f'<img src="{img}" alt="{safe_title}" style="max-width:100%;height:auto;" />')
                       added += 1
 
           target.write_text("\n".join(out) + "\n", encoding="utf-8")
